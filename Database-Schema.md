@@ -44,6 +44,7 @@
 |   `updated_at`  |    datatime   | not null                       |
 
 - `author_id` references `users`
+- `post_id` references `posts`
 - index on `author_id, unique: true`
 - index on `post_id, unique: true`
 - `belongs_to post`
