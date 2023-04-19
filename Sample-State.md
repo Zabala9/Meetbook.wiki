@@ -6,7 +6,7 @@
             11: {
                 id: 11,
                 name: "Steven",
-                lastname: "Zabala"
+                lastname: "Zabala",
                 email: "zabalasteven9@gmail.com"
             },
             12: {
@@ -17,15 +17,15 @@
             },
             13: {
                 id: 13,
-                name: "Yamile"
-                lastname: "Varon"
+                name: "Yamile",
+                lastname: "Varon",
                 email: "yamilevaron@gmail.com"
             }
         },
         posts: {
             1: {
                 id: 1,
-                content: "This app is great!"
+                content: "This app is great!",
                 authorId: 11
             },
             2: {
@@ -37,12 +37,12 @@
         comments: {
             1: {
                 id: 1,
-                content: "I'm down"
+                content: "I'm down",
                 authorId: 11
             },
             2: {
                 id: 2,
-                content: "Yes! I also love it"
+                content: "Yes! I also love it",
                 authorId: 13
             }
         },
@@ -63,7 +63,7 @@
         loading: true/false
     },
     errors: {
-        login: ["incorrect username or password"]
+        login: ["incorrect username or password"],
         postForm: ["The post cannot be empty"],
         commentForm: ["The comment cannot be empty"]
     },
