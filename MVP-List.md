@@ -3,11 +3,11 @@
 ## 1. Hosting
 
 ## 2. Account creation, Login, guest login
-- Users can create an account and log out
+- Users can create an account, login and log out
 - Users can use guest login to try the site
 
 ## 3. Posts
-- Users can create, edit and eliminate posts
+- Logged in users can create, edit and eliminate posts
 
 ## 4. Profile
 - Users have a public profile where other users can see their posts
