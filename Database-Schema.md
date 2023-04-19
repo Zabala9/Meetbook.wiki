@@ -60,8 +60,8 @@
 |   `created_at`  |    datatime   | not null                       |
 |   `updated_at`  |    datatime   | not null                       |
 
-- `post_id` references posts
-- `author_id` references users
+- `post_id` references `posts`
+- `author_id` references `users`
 - index on `[:author_id, :post_id], unique: true`
 - `belongs_to user`
 - `belongs_to post`
