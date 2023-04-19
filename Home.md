@@ -1,7 +1,7 @@
 Welcome to the (name) wiki!
 
 # (No name yet) Design Documents
-+ [name](home)
+[(name) live](home)
 
 + [MVP List](mvp-List)
 + [Database Schema](database-schema)
