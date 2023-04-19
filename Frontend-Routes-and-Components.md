@@ -1,1 +1,22 @@
-.
+- `/`
+  - `Splash`
+- `/login`
+  - `Session Form`
+- `/signup`
+  - `Session Form`
+- `/feed`
+  - `Posts index`
+- `/users/:userId`
+  - `Profile`
+  - `Posts index`
+- `/posts/new`
+  - `Post Form`
+- `/posts/postId/comments`
+  - `Post show`
+  - `Comments show`
+- `/posts/postId/edit`
+  - `Post Form`
+- `/comments/new`
+  - `Comment Form`
+- `posts/postId/comments/commentId/edit`
+  - `Comment Form`
