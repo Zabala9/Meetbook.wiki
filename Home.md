@@ -1,6 +1,7 @@
-Welcome to the FS-Project wiki!
+Welcome to the (name) wiki!
 
-# FS-Proposal
+# (No name yet) Design Documents
++[name](home)
 
 + [MVP List](mvp-List)
 + [Database Schema](database-schema)
