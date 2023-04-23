@@ -1,7 +1,7 @@
-Welcome to the (name) wiki!
+Welcome to the Meetbook wiki!
 
-# (No name yet) Design Documents
-[(name) live](home)
+# Meetbook Design Documents
+[Meetbook live](home)
 
 + [MVP List](mvp-List)
 + [Database Schema](database-schema)
