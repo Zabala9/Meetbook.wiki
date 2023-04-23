@@ -24,7 +24,7 @@
 |-----------------|---------------|--------------------------------|
 |      `id`       |     bigint    | not null, primary key          |
 |    `content`    |     string    | not null                       |
-|   `author_id`   |     integer   | not null, indexed, foreign key |
+|   `author_id`   |     bigint    | not null, indexed, foreign key |
 |   `created_at`  |    datatime   | not null                       |
 |   `updated_at`  |    datatime   | not null                       |
 
