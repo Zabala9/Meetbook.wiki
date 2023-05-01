@@ -12,13 +12,18 @@
 ## 4. Profile
 - Users have a public profile where other users can see their posts
 
-## 5. Likes and comments
-- Users can comment or like a post
+## 5. Likes
+- Users can like a post
+- The like count is displayed for each post
 
-## 6. Search Users
+## 6. Comments
+- Users can comment a post
+- The comments are displayed for each post
+
+## 7. Search Users
 - Users can search for other users and add them as a friend
 
-## 7. Messages
+## 8. Messages
 - Users can send messages to other users
 
-## 8. Production README
+## 9. Production README
