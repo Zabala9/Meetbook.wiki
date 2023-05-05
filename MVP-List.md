@@ -21,6 +21,6 @@
 - The comments are displayed for each post
 
 ## 7. Search Users
-- Users can search for other users and add them as a friend
+- Users can search for other users and see their posts
 
 ## 9. Production README
