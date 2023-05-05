@@ -23,7 +23,4 @@
 ## 7. Search Users
 - Users can search for other users and add them as a friend
 
-## 8. Messages
-- Users can send messages to other users
-
 ## 9. Production README
