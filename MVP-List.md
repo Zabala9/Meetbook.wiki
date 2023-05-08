@@ -1,4 +1,4 @@
-(no name yet), is a Facebook clone, is a social media application that allows users to add other users as 'friends', communicate with them via messages, post images or snippets of text, the users can comment a posts and like it
+Meetbook, is a Facebook clone, is a social media application that allows users to add other users as 'friends', communicate with them via messages, post images or snippets of text, the users can comment a posts and like it
 
 ## 1. Hosting
 
